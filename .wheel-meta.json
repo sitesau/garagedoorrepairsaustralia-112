@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1150,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsaustralia-112",
+  "project": "garage-door-repairs-local-options-compared-b09eb4d4a3b995dae21a",
+  "parent_t1_ref": "garagedoorrepairsaustralia-155",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsaustralia.com.au",
+  "primary_kw": "garage door repairs local options compared",
+  "intended_url": "https://sitesau.github.io/garagedoorrepairsaustralia-112/",
+  "tier": "T2",
+  "writeback_nonce": "cec15b8559dbf98f",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/garage-door-repairs-02a495c3095da41b67e670b9b2878caf8a119668/",
+      "anchor": "Garage Door Repairs: Australia",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
